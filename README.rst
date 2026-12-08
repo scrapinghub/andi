@@ -34,7 +34,7 @@ Installation
 
     pip install andi
 
-andi requires Python >= 3.10.
+andi requires Python >= 3.11.
 
 Goal
 ====
